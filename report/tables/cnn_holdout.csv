@@ -1,0 +1,4 @@
+model,macro_f1,accuracy,balanced_accuracy
+1D,0.97114,0.971429,0.971429
+2D,1.0,1.0,1.0
+3D,1.0,1.0,1.0

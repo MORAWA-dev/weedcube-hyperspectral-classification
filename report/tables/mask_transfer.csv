@@ -1,0 +1,16 @@
+fold,mask,macro_f1
+0,Current,1.0
+0,Strict,0.87479
+0,Relaxed,0.919623
+1,Current,1.0
+1,Strict,0.912925
+1,Relaxed,0.95102
+2,Current,1.0
+2,Strict,0.782953
+2,Relaxed,0.731973
+3,Current,1.0
+3,Strict,1.0
+3,Relaxed,0.95102
+4,Current,1.0
+4,Strict,0.910714
+4,Relaxed,1.0

@@ -1,0 +1,5 @@
+threshold,groups,largest_group,valid_folds,macro_f1
+0.003,123,2,True,1.0
+0.005,112,5,True,1.0
+0.01,61,14,False,
+0.02,8,62,False,

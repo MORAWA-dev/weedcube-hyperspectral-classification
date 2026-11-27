@@ -1,0 +1,2 @@
+image_id,truth,prediction,model
+waterhemp.zip:waterhemp/waterhemp_5.npy,waterhemp,redroot_pigweed,1D

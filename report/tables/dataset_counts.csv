@@ -1,0 +1,15 @@
+species,split,images,patches,occupancy
+canola,development,15,3000,0.892247
+canola,holdout,5,1000,0.892707
+kochia,development,15,3000,0.725542
+kochia,holdout,5,1000,0.748978
+ragweed,development,15,3000,0.719274
+ragweed,holdout,5,1000,0.715084
+redroot_pigweed,development,35,7000,0.882618
+redroot_pigweed,holdout,5,1000,0.903182
+soybean,development,15,3000,0.951942
+soybean,holdout,5,1000,0.946351
+sugarbeet,development,15,3000,0.867004
+sugarbeet,holdout,5,1000,0.863636
+waterhemp,development,15,3000,0.858569
+waterhemp,holdout,5,1000,0.866364
